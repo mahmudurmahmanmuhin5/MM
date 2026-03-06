@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCN Splash</title>
+    <style>
+        /* পুরো পেজের ডিজাইন */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #BFEEFE; /* আপনার দেওয়া কালার */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* লোগো কন্টেইনার */
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* লোগো ডিজাইন (রেসপন্সিভ) */
+        .logo {
+            /* ল্যাপটপের জন্য আপনার দেওয়া ফিক্সড সাইজ */
+            width: 344px;
+            height: 273px;
+            object-fit: contain; /* লোগো ফেটে না যায় */
+            animation: logoFadeIn 2s ease-in-out;
+        }
+
+        /* ফোনের জন্য ছোট স্ক্রিনে লোগো একটু ছোট হবে যেন ফেটে না যায় */
+        @media (max-width: 480px) {
+            .logo {
+                width: 75%; /* ফোনের স্ক্রিনের ৮০% জায়গা নিবে */
+                height: auto;
+            }
+        }
+
+        /* হালকা এনিমেশন */
+        @keyframes logoFadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); } 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-container">
+        <img src="Logo.jpg" alt="SCN Logo" class="logo">
+    </div>
+
+    <script>
+        // ৪ সেকেন্ড পর index.html এ চলে যাবে
+        setTimeout(function() {
+            window.location.href = "Home.html";
+        }, 5000);
+    </script>
+</body>
+</html>
